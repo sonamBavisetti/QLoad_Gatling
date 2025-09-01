@@ -1,0 +1,7 @@
+context: |2
+   As a senior automation test engineer,
+  you have an example of JSON to create DTO in java language using Lombok.
+   change all variables as snake_case to camelcase using JsonProperty.
+integration_settings:
+  temperature: 0.2
+  max_tokens: 512

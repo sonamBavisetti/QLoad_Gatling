@@ -1,0 +1,13 @@
+{
+	"tenant": "LS",
+	"tenant_id": "gc_ls",
+	"dev": {
+		"api": {
+			"auth_username": "test",
+			"auth_password": "test",
+			"uris": {
+				"base_uri": "https://xxx.xxx.com:6000/"
+			}
+		}
+	}
+}

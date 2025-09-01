@@ -1,0 +1,68 @@
+{
+  "Explain Broken" : {
+    "description" : "Explain what is wrong with the code",
+    "template" : "Explain_Broken.yaml",
+    "external" : false,
+    "prompt_type" : "LOCAL_PROMPT"
+  },
+  "Refactor This" : {
+    "description" : "Refactors the code to be more readable",
+    "template" : "Refactor_This.yaml",
+    "external" : false,
+    "prompt_type" : "LOCAL_PROMPT"
+  },
+  "Comment Code" : {
+    "description" : "Add comments to the code",
+    "template" : "Comment_Code.yaml",
+    "external" : false,
+    "prompt_type" : "LOCAL_PROMPT"
+  },
+  "Add Unit Tests" : {
+    "description" : "Create unit-tests for selected code",
+    "template" : "Add_Unit_Tests.yaml",
+    "external" : false,
+    "prompt_type" : "LOCAL_PROMPT"
+  },
+  "Code Me This" : {
+    "description" : "Generate code based on the comment",
+    "template" : "Code_Me_This.yaml",
+    "external" : false,
+    "prompt_type" : "LOCAL_PROMPT"
+  },
+  "Prompt1" : {
+    "description" : "Prompt1",
+    "template" : "Prompt1.yaml",
+    "external" : false,
+    "prompt_type" : "LOCAL_PROMPT"
+  },
+  "BDD scenarios creator_prompt" : {
+    "description" : "Address auto suggestion BDD scenarios creator",
+    "external" : true,
+    "prompt_id" : 6,
+    "prompt_type" : "PROMPT"
+  },
+  "Test case creator_prompt" : {
+    "description" : "Test case creator",
+    "external" : true,
+    "prompt_id" : 5,
+    "prompt_type" : "PROMPT"
+  },
+  "Test Strategy creator_prompt" : {
+    "description" : "Test Strategy creator",
+    "external" : true,
+    "prompt_id" : 4,
+    "prompt_type" : "PROMPT"
+  },
+  "QA Datasource_datasource" : {
+    "description" : "Test Case Enhancement Using Meeting Transcript",
+    "external" : true,
+    "prompt_id" : 3,
+    "prompt_type" : "DATASOURCE"
+  },
+  "externalPrompt_prompt" : {
+    "description" : "externalprompt",
+    "external" : true,
+    "prompt_id" : 7,
+    "prompt_type" : "PROMPT"
+  }
+}
